@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Zaza 💖</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div id="hearts-container"></div>
+
+<!-- ===================== -->
+<!-- QR PAGE -->
+<!-- ===================== -->
+<section id="qrPage" class="screen active">
+
+    <div class="card">
+
+        <h1>🎀 Happy Birthday 🎀</h1>
+
+        <p class="subtitle">
+            Keep scrolling 👀
+        </p>
+
+        <img
+            src="assets/img/qr.png"
+            alt="QR Code"
+            class="qr-image"
+        >
+
+        <button id="btnQr">
+            Tap Tap!
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===================== -->
+<!-- LOADING -->
+<!-- ===================== -->
+<section id="loading" class="screen hidden">
+
+    <div class="loading-box">
+
+        <div class="loading-heart">
+            💖
+        </div>
+
+        <h2>Making your surprise... </h2>
+
+        <div class="progress">
+
+            <div id="progress-bar"></div>
+
+        </div>
+
+        <p id="loading-text">
+            Loading 0%
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ===================== -->
+<!-- PIN PAGE -->
+<!-- ===================== -->
+<section id="pinPage" class="screen hidden">
+
+    <div class="card">
+
+        <h1>🔐 Secret PIN</h1>
+
+        <p>
+            Enter the secret pin
+            
+        </p>
+            
+        <input
+            id="pinInput"
+            type="password"
+            maxlength="6"
+            placeholder="******"
+        >
+        
+        </p>
+
+            Hint: 181005
+        </p>
+
+        <button id="checkPin">
+            Unlock
+        </button>
+
+        <p id="pinError"></p>
+
+    </div>
+
+</section>
+<!-- ===================== -->
+<!-- ENVELOPE PAGE -->
+<!-- ===================== -->
+<section id="envelopePage" class="screen hidden">
+
+    <div class="card">
+
+        <h1>💌 Ada Sesuatu Buat Kamu!</h1>
+
+    
+
+        <div id="envelope" class="envelope">
+
+            <div class="envelope-front"></div>
+
+            <div class="envelope-back"></div>
+
+            <div class="letter-paper">
+                🤍🤍🤍🤍
+            </div>
+
+        </div>
+
+        <button id="openEnvelope">
+            TAP HERE!!!
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===================== -->
+<!-- LETTER PAGE -->
+<!-- ===================== -->
+<section id="letterPage" class="screen hidden">
+
+    <div class="letter">
+
+        <h1> HAPPY BIRTHDAYY ZAZA </h1>
+
+        <p>
+            Finally, it's your day!!!
+        </p>
+
+        <p>
+           Jadi hari ini nggak boleh sedih, nggak boleh overthinking, 
+           pokoknya tugas kamu cuma satu, nikmatin hari spesialmu sepuasnya. 
+        </p>
+
+        <p>
+            Semoga semua hal baik selalu datang ke kamu,
+            semua doa yang kamu panjatkan pelan-pelan jadi kenyataan
+            dan semoga tahun ini jauh lebih seru dari tahun sebelumnya
+        </p>
+
+        <p>
+            Btw... jangan buru-buru ya 👀 
+            Masih ada beberapa kejutan kecil yang udah aku siapin buat kamu. 
+            Jadi scroll terus, enjoy every little surprise, and have fun! 
+        </p>
+
+        <p class="signature">
+            — JAY
+        </p>
+
+        <button id="nextGallery">
+            Lanjut 📸
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===================== -->
+<!-- CONFETTI -->
+<!-- ===================== -->
+<canvas id="confettiCanvas"></canvas>
+
+<!-- ===================== -->
+<!-- GALLERY PAGE -->
+<!-- ===================== -->
+<section id="galleryPage" class="screen hidden">
+
+    <div class="card gallery-card">
+
+        <h1>📸 Memory Lane</h1>
+
+        <p>
+            Every picture tells a story💕
+        </p>
+
+        <div class="gallery">
+
+            <img src="assets/img/foto1.jpg" alt="Photo 1">
+
+            <img src="assets/img/1.jpg" alt="Photo 2">
+
+            <img src="assets/img/3.jpg" alt="Photo 3">
+
+            <img src="assets/img/4.jpg" alt="Photo 4">
+
+            <img src="assets/img/5.jpg" alt="Photo 5">
+
+            <img src="assets/img/foto2.jpg" alt="Photo 6">
+
+        </div>
+
+        <button id="nextPuzzle">
+            Main Puzzle 🧩
+        </button>
+
+    </div>
+
+</section>
+<!-- ===================== -->
+<!-- PUZZLE PAGE -->
+<!-- ===================== -->
+<section id="puzzlePage" class="screen hidden">
+
+    <div class="card">
+
+        <h1>🧩 Mini Puzzle</h1>
+
+        <p>
+            Yuk susun puzzlenya!
+        </p>
+
+        <div id="puzzle-board"></div>
+
+        <button id="finishPuzzle">
+            Yeayy selesai ✨
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===================== -->
+<!-- FLOWER PAGE -->
+<!-- ===================== -->
+<section id="flowerPage" class="screen hidden">
+
+    <div class="card">
+
+        <h1>💐 Untuk Kamu</h1>
+
+        <p>
+            A bouqet full of love 🌸
+        </p>
+
+        <div id="flowerBouquet">
+
+            <div class="flower">🌷</div>
+            <div class="flower">🌸</div>
+            <div class="flower">🌹</div>
+            <div class="flower">🌺</div>
+            <div class="flower">🌼</div>
+
+        </div>
+
+        <button id="nextMusic">
+            Lanjut Playlist 🎵
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===================== -->
+<!-- PLAYLIST PAGE -->
+<!-- ===================== -->
+<section id="musicPage" class="screen hidden">
+
+    <div class="card">
+
+        <h1>🎵 Playlist</h1>
+
+        <p>
+            Song that remind me of you
+        </p>
+
+        <div class="playlist">
+
+            <button class="playSong"
+                data-src="assets/music/abaoutyou.mp3">
+                ▶ Song 1
+            </button>
+
+            <button class="playSong"
+                data-src="assets/music/lany you!.mp3">
+                ▶ Song 2
+            </button>
+
+            <button class="playSong"
+                data-src="assets/music/iris.mp3">
+                ▶ Song 3
+            </button>
+
+        </div>
+
+        <audio
+            id="audioPlayer"
+            controls>
+        </audio>
+
+        <button id="toEnding">
+            Just One More!
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===================== -->
+<!-- ENDING PAGE -->
+<!-- ===================== -->
+<section id="endingPage" class="screen hidden">
+
+    <div class="card ending-card">
+
+        <h1>Yeay, kamu berhasil sampai di bagian terakhir! </h1>
+
+        <h2> I LOVE YOUUU </h2>
+
+        <p>
+            HAPPY BIRTHDAYY CANTIKKKK.
+        </p>
+
+        <p>
+            Makasih ya sudah meluangkan waktu
+            buat melihat semua surprise ini sampai selesai. 
+            Semoga semua hal kecil yang ada di sini 
+            bisa bikin kamu tersenyum, walaupun cuma sebentar.
+        </p>
+
+        <p>
+            Semoga di usia yang baru ini kamu selalu diberi kesehatan
+            kebahagiaan, rezeki yang melimpah, dipermudah dalam mengejar 
+            semua impianmu, dan selalu dikelilingi orang-orang yang tulus menyayangimu.
+            Tetap jadi pribadi yang baik, jangan lupa menikmati setiap proses
+            dan semoga tahun ini menjadi salah satu tahun terbaik dalam hidupmu.
+        </p>
+
+        <h3>
+            See you on your next birthday. 
+            Until then, keep smiling and take care. 
+            Happy Birthday once again! 
+        </h3>
+
+    </div>
+
+</section>
+
+<!-- ===================== -->
+<!-- BACKGROUND MUSIC -->
+<!-- ===================== -->
+
+<audio id="bgMusic" loop>
+
+    <source
+        src="assets/music/background.mp3"
+        type="audio/mpeg">
+
+</audio>
+
+<!-- ===================== -->
+<!-- JAVASCRIPT -->
+<!-- ===================== -->
+
+<script src="js/confetti.js"></script>
+<script src="js/puzzle.js"></script>
+<script src="js/flowers.js"></script>
+<script src="js/music.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

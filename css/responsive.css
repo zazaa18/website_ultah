@@ -1,0 +1,243 @@
+/* =========================================
+   RESPONSIVE.CSS
+   Birthday Website - Pink Pastel Kawaii
+========================================= */
+
+/* ---------- Laptop Kecil ---------- */
+@media (max-width:1200px){
+
+    .card,
+    .letter,
+    .ending-card{
+        max-width:90%;
+    }
+
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width:992px){
+
+    body{
+        font-size:15px;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    h2{
+        font-size:1.5rem;
+    }
+
+    .card{
+        width:90%;
+        padding:30px;
+    }
+
+    .letter,
+    .ending-card{
+        width:95%;
+        padding:30px;
+    }
+
+    #puzzle-board{
+        width:360px;
+        height:360px;
+    }
+
+    .gallery{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width:768px){
+
+    .screen{
+        padding:20px;
+    }
+
+    h1{
+        font-size:1.8rem;
+    }
+
+    h2{
+        font-size:1.3rem;
+    }
+
+    h3{
+        font-size:1.1rem;
+    }
+
+    p{
+        font-size:14px;
+        line-height:1.7;
+    }
+
+    .card{
+        width:100%;
+        border-radius:25px;
+        padding:25px;
+    }
+
+    .letter{
+        width:100%;
+        padding:25px;
+    }
+
+    .ending-card{
+        width:100%;
+        padding:25px;
+    }
+
+    button{
+        width:100%;
+        padding:15px;
+        font-size:15px;
+    }
+
+    input{
+        width:100%;
+    }
+
+    .progress{
+        width:100%;
+    }
+
+    .qr-image{
+        width:180px;
+    }
+
+    .envelope{
+        width:200px;
+        height:145px;
+    }
+
+    .letter-inside{
+        height:110px;
+        font-size:38px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+        gap:15px;
+    }
+
+    .gallery img{
+        height:230px;
+    }
+
+    #puzzle-board{
+    width:270px;
+    display:grid;
+    grid-template-columns:repeat(3,80px);
+    grid-template-rows:repeat(3,80px);
+    gap:8px;
+    justify-content:center;
+}
+
+.puzzle-piece{
+    width:80px;
+    height:80px;
+    font-size:30px;
+}
+
+    #flowerBouquet{
+        gap:10px;
+    }
+
+    .flower{
+        font-size:50px;
+    }
+
+    .playlist{
+        width:100%;
+    }
+
+    audio{
+        width:100%;
+    }
+
+}
+
+/* ---------- HP Kecil ---------- */
+@media (max-width:480px){
+
+    body{
+        font-size:14px;
+    }
+
+    h1{
+        font-size:1.55rem;
+    }
+
+    h2{
+        font-size:1.2rem;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    .letter{
+        padding:20px;
+    }
+
+    .ending-card{
+        padding:20px;
+    }
+
+    .qr-image{
+        width:150px;
+    }
+
+    .envelope{
+        width:170px;
+        height:125px;
+    }
+
+    .letter-inside{
+        height:95px;
+        font-size:32px;
+    }
+
+    #puzzle-board{
+        width:260px;
+        height:260px;
+        gap:3px;
+    }
+
+    .puzzle-piece{
+        font-size:20px;
+    }
+
+    .flower{
+        font-size:42px;
+    }
+
+    button{
+        font-size:14px;
+        padding:13px;
+    }
+
+}
+
+/* ---------- Landscape HP ---------- */
+@media (max-height:500px){
+
+    .screen{
+        padding:15px;
+    }
+
+    .card,
+    .letter,
+    .ending-card{
+        transform:scale(.9);
+    }
+
+    .gallery img{
+        height:160px;
+    }
+
+}
